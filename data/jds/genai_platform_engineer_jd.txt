@@ -1,0 +1,24 @@
+We are looking for a Senior GenAI Platform Engineer.
+
+Required Skills:
+
+- Python
+- AWS
+- LangGraph
+- LangChain
+- OpenAI
+- RAG
+- Agentic AI
+- MCP
+- Kubernetes
+- Docker
+- Terraform
+- Azure OpenAI
+
+Responsibilities:
+
+- Build enterprise AI platforms
+- Design Agentic AI workflows
+- Build Hybrid RAG systems
+- Productionize LLM applications
+- Implement AI observability

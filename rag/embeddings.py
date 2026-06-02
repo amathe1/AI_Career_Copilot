@@ -1,0 +1,18 @@
+from openai import OpenAI
+
+from config.settings import settings
+
+
+client = OpenAI(
+    api_key=settings.OPENAI_API_KEY
+)
+
+
+def get_embedding(text: str):
+
+    response = client.embeddings.create(
+        model=settings.OPENAI_EMBEDDING_MODEL,
+        input=text
+    )
+
+    return response.data[0].embedding
